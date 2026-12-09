@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36036561/README.md)
 # SIPEDO — Sistem Informasi Pengelolaan Donasi
 
 Project UAP Praktikum Cloud Computing — Sistem informasi pengelolaan donasi berbasis web (PHP 8.3 MVC & MySQL 8.4) yang dikemas dan dijalankan menggunakan **Docker** dan **Docker Compose**.
